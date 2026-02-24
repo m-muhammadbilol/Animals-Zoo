@@ -1,0 +1,12 @@
+.CRUD {
+  display: flex;
+  gap: 20px;
+}
+.el {
+  font-size: 14px;
+  font-weight: 300;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1;
+}
